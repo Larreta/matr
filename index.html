@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El menor y su cofactor</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <p class="etiqueta">ÁLGEBRA LINEAL · EJEMPLO INTERACTIVO</p>
+    <h1>El menor y su cofactor</h1>
+    <p>Selecciona un elemento y observa qué sucede al eliminar su fila y su columna.</p>
+    <p id="paso" class="paso" role="status" aria-live="polite">Selecciona un número para comenzar.</p><div class="paneles">
+      <section>
+        <h2>1. Selecciona un elemento</h2>
+        <div id="matriz" class="matriz" aria-label="Matriz A"></div>
+        <button id="animar" class="principal">Animar paso a paso</button>
+        <button id="reiniciar">Reiniciar</button>
+      </section>
+      <section>
+        <h2>2. Calcula el menor</h2>
+        <p id="seleccion"></p>
+        <div id="submatriz" class="matriz pequena" aria-label="Submatriz restante"></div>
+        <svg id="flechas" aria-hidden="true"></svg><div id="resultado" role="status" aria-live="polite"></div>
+      </section>
+    </div>
+    <p class="nota">El menor Mᵢⱼ es el determinante de la submatriz restante. El cofactor es Cᵢⱼ = (−1)ⁱ⁺ʲ Mᵢⱼ.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
